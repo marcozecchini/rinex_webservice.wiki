@@ -20,7 +20,7 @@ Following this ISO, we would like to provide the user the following metadata:
 |:-:|:-:|:-:|
 | Resource Title | A brief string that summarize the content of the file | It has to be written in the metadata language e.g. "Land Use map of MyCountry" |
 | Resource Abstract | Non-empty brief narrative summary of the content of the resource | |
-| Temporal references | Information related to the upload, that include include the date of publication, date of last revision, date of creation  | (with [code](http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#CI_DateTypeCode) related to date encoding ’*iso19139*) |
+| Temporal references | Information related to the upload, that include the date of publication, date of last revision, date of creation  | To perform with [code](http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#CI_DateTypeCode) related to date encoding ’*iso19139* |
 | Keywords for the resource | Information about the aim of the recording |  |
 | Geographic bounding box  | The area that inscribe the location of the recording | To understand which coordinates we have to use.  |
 | Validation | A flag that helps the user to understand whether the recording has been checked and approved by a domain expert. | This box contains also information about the expert user and when he validated the observation. |
