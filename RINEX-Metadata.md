@@ -4,9 +4,22 @@
 
 Following this ISO, we would like to provide the user the following metadata:
 
-* File identifier -> *We need to understand how to compute it*
-* Metadata language, e.g. english (with [code](https://www.loc.gov/standards/iso639-2/php/code_list.php) related to language encoding *iso639-2*, e.g. /eng) and utf-8
-* Metadata point of contact, e.g. organization, email, role
+
+| Information | Description | Notes |
+|:-:|:-:|:-:|
+| File identifier  | An ID for each RINEX file uploaded | To understand how to set it |
+| Metadata language | The language used in the RINEX file | We have to use the [code](https://www.loc.gov/standards/iso639-2/php/code_list.php) related to language encoding *iso639-2*|
+| Point of contact | The main information about the user that uploaded the observation | Organization, E-mail, Role, ... |
+| Date of the recording | Date referred to the beginning of the recording | Timestamp and timezone |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+
+
 * Metadata date, e.g. timestamp and, optionally, timezone
 * Identification Info
 * Resource Title, e.g. "Land Use map of MyCountry" in metadata language
