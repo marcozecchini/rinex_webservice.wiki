@@ -4,6 +4,7 @@
 
 Following this ISO, we would like to provide the user the following metadata:
 
+### General Requirements
 
 | Information | Description | Notes |
 |:-:|:-:|:-:|
@@ -11,7 +12,12 @@ Following this ISO, we would like to provide the user the following metadata:
 | Metadata language | The language used in the RINEX file | We have to use the [code](https://www.loc.gov/standards/iso639-2/php/code_list.php) related to language encoding *iso639-2*|
 | Point of contact | The main information about the user that uploaded the observation | Organization, E-mail, Role, ... |
 | Date of the recording | Date referred to the beginning of the recording | Timestamp and timezone |
-| Identification Info |  |  |
+
+
+### Identification Info
+
+| Information | Description | Notes |
+|:-:|:-:|:-:|
 | Resource Title | in metadata language | e.g. "Land Use map of MyCountry" |
 | Resource Abstract | non-empty brief narrative summary of the content of the resource |  |
 | Temporal references | Information related to the upload, that include include the date of publication, date of last revision, date of creation  | (with [code](http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#CI_DateTypeCode) related to date encoding ’*iso19139*) |
